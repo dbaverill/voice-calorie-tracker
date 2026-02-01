@@ -26,7 +26,7 @@ export default function App() {
   const [base64Image, setBase64Image] = useState<string>("");
 
   // ⚠️ IMPORTANT: PASTE YOUR PUBLIC URL HERE AGAIN (No trailing slash)
-  const BASE_URL = "https://curly-broccoli-wrpwqp59w79gc7gq-8000.app.github.dev"; 
+  const BASE_URL = "http://13.219.244.61:8000"; 
 
   // 1. Initial Load & Silent Sync
   useEffect(() => {
